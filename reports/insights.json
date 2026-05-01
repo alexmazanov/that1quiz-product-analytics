@@ -1,0 +1,97 @@
+{
+  "period": "2022-03-17 - 2026-04-24",
+  "games_count": 87,
+  "team_result_rows": 1380,
+  "unique_teams_anonymized": 173,
+  "returning_teams": 76,
+  "one_time_teams": 97,
+  "avg_teams_first10": 9.7,
+  "avg_teams_last10": 16.9,
+  "avg_median_pct_first10": 0.697,
+  "avg_median_pct_last10": 0.741,
+  "corr_medianpct_teams": 0.051,
+  "year_summary": [
+    {
+      "year": 2022,
+      "games": 14,
+      "avg_teams": 10.14,
+      "avg_median_base_pct": 0.674,
+      "revenue_records": 6,
+      "total_revenue": 3058.0
+    },
+    {
+      "year": 2023,
+      "games": 22,
+      "avg_teams": 17.36,
+      "avg_median_base_pct": 0.664,
+      "revenue_records": 22,
+      "total_revenue": 29571.29
+    },
+    {
+      "year": 2024,
+      "games": 21,
+      "avg_teams": 17.0,
+      "avg_median_base_pct": 0.729,
+      "revenue_records": 21,
+      "total_revenue": 29119.99
+    },
+    {
+      "year": 2025,
+      "games": 23,
+      "avg_teams": 16.74,
+      "avg_median_base_pct": 0.728,
+      "revenue_records": 23,
+      "total_revenue": 33540.2
+    },
+    {
+      "year": 2026,
+      "games": 7,
+      "avg_teams": 16.71,
+      "avg_median_base_pct": 0.726,
+      "revenue_records": 7,
+      "total_revenue": 10158.08
+    }
+  ],
+  "top_participation_anonymized": [
+    [
+      "Team_074",
+      87
+    ],
+    [
+      "Team_036",
+      73
+    ],
+    [
+      "Team_115",
+      65
+    ],
+    [
+      "Team_085",
+      62
+    ],
+    [
+      "Team_082",
+      55
+    ],
+    [
+      "Team_136",
+      52
+    ],
+    [
+      "Team_028",
+      44
+    ],
+    [
+      "Team_099",
+      44
+    ],
+    [
+      "Team_081",
+      43
+    ],
+    [
+      "Team_084",
+      41
+    ]
+  ]
+}

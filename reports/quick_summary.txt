@@ -1,0 +1,12 @@
+That1Quiz Product Analytics - Quick Summary
+
+Games analyzed: 87
+Period: 2022-03-17 - 2026-04-24
+Average teams per game: 15.9
+Maximum teams per game: 22
+Unique teams: 173
+
+Growth proxy:
+Average teams in first 10 games: 9.7
+Average teams in last 10 games: 16.9
+Absolute growth: 7.2 teams per game
